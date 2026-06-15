@@ -1,2 +1,1 @@
-# -
-可以將影片中的日文翻成中文
+Japanese to Chinese Desktop Translator for Anime and Drama
